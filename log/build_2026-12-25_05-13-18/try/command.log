@@ -1,0 +1,2 @@
+Invoking command in '/home/akash-madhav/intern_ws/build/try': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/akash-madhav/intern_ws/src/try -DCMAKE_INSTALL_PREFIX=/home/akash-madhav/intern_ws/install/try
+Invoked command in '/home/akash-madhav/intern_ws/build/try' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/akash-madhav/intern_ws/src/try -DCMAKE_INSTALL_PREFIX=/home/akash-madhav/intern_ws/install/try

@@ -1,0 +1,6 @@
+setup.py
+try/__init__.py
+try.egg-info/PKG-INFO
+try.egg-info/SOURCES.txt
+try.egg-info/dependency_links.txt
+try.egg-info/top_level.txt

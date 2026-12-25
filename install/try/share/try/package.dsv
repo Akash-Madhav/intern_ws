@@ -1,0 +1,11 @@
+source;share/try/hook/cmake_prefix_path.ps1
+source;share/try/hook/cmake_prefix_path.dsv
+source;share/try/hook/cmake_prefix_path.sh
+source;share/try/hook/pythonpath.ps1
+source;share/try/hook/pythonpath.dsv
+source;share/try/hook/pythonpath.sh
+source;share/try/local_setup.bash
+source;share/try/local_setup.dsv
+source;share/try/local_setup.ps1
+source;share/try/local_setup.sh
+source;share/try/local_setup.zsh

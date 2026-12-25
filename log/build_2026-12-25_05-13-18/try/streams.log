@@ -1,0 +1,39 @@
+[0.017s] Invoking command in '/home/akash-madhav/intern_ws/build/try': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/akash-madhav/intern_ws/src/try -DCMAKE_INSTALL_PREFIX=/home/akash-madhav/intern_ws/install/try
+[0.188s] -- The C compiler identification is GNU 13.3.0
+[0.328s] -- The CXX compiler identification is GNU 13.3.0
+[0.366s] -- Detecting C compiler ABI info
+[0.540s] -- Detecting C compiler ABI info - done
+[0.551s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.552s] -- Detecting C compile features
+[0.553s] -- Detecting C compile features - done
+[0.570s] -- Detecting CXX compiler ABI info
+[0.766s] -- Detecting CXX compiler ABI info - done
+[0.780s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.780s] -- Detecting CXX compile features
+[0.781s] -- Detecting CXX compile features - done
+[0.793s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.045s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.239s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.300s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.318s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.337s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.354s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.435s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.439s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.542s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.564s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.586s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.670s] -- Found rclpy: 7.1.13 (/opt/ros/jazzy/share/rclpy/cmake)
+[1.672s] -- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.686s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.769s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:53 (message):
+[1.769s]   ament_package_xml() package name 'try' in '/package.xml' does not match
+[1.769s]   current PROJECT_NAME 'my_robot_package'.  You must call project() with the
+[1.769s]   same package name before.
+[1.770s] Call Stack (most recent call first):
+[1.770s]   /opt/ros/jazzy/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)
+[1.770s]   CMakeLists.txt:26 (ament_lint_auto_find_test_dependencies)
+[1.770s] 
+[1.770s] [0m
+[1.770s] -- Configuring incomplete, errors occurred!
+[1.782s] Invoked command in '/home/akash-madhav/intern_ws/build/try' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/akash-madhav/intern_ws/src/try -DCMAKE_INSTALL_PREFIX=/home/akash-madhav/intern_ws/install/try

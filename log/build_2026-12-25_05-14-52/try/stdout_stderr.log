@@ -1,0 +1,64 @@
+-- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found rclpy: 7.1.13 (/opt/ros/jazzy/share/rclpy/cmake)
+-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (1.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/akash-madhav/intern_ws/build/try
+Built target ament_cmake_python_copy_try
+running egg_info
+creating try.egg-info
+writing try.egg-info/PKG-INFO
+writing dependency_links to try.egg-info/dependency_links.txt
+writing top-level names to try.egg-info/top_level.txt
+writing manifest file 'try.egg-info/SOURCES.txt'
+reading manifest file 'try.egg-info/SOURCES.txt'
+writing manifest file 'try.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_try_egg
+-- Install configuration: ""
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/environment/pythonpath.sh
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/environment/pythonpath.dsv
+-- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try-0.0.0-py3.12.egg-info
+-- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try-0.0.0-py3.12.egg-info/dependency_links.txt
+-- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try-0.0.0-py3.12.egg-info/PKG-INFO
+-- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try-0.0.0-py3.12.egg-info/SOURCES.txt
+-- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try-0.0.0-py3.12.egg-info/top_level.txt
+-- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try
+-- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try/__init__.py
+Listing '/home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try'...
+Compiling '/home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try/__init__.py'...
+-- Installing: /home/akash-madhav/intern_ws/install/try/lib/try/hello_world.py
+-- Up-to-date: /home/akash-madhav/intern_ws/install/try/share/try
+-- Up-to-date: /home/akash-madhav/intern_ws/install/try/share/try
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/my_world.sdf
+-- Up-to-date: /home/akash-madhav/intern_ws/install/try/share/try
+-- Up-to-date: /home/akash-madhav/intern_ws/install/try/share/try
+-- Up-to-date: /home/akash-madhav/intern_ws/install/try/share/try
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/ament_index/resource_index/package_run_dependencies/try
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/ament_index/resource_index/parent_prefix_path/try
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/environment/ament_prefix_path.sh
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/environment/ament_prefix_path.dsv
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/environment/path.sh
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/environment/path.dsv
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/local_setup.bash
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/local_setup.sh
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/local_setup.zsh
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/local_setup.dsv
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/package.dsv
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/ament_index/resource_index/packages/try
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/cmake/tryConfig.cmake
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/cmake/tryConfig-version.cmake
+-- Installing: /home/akash-madhav/intern_ws/install/try/share/try/package.xml
