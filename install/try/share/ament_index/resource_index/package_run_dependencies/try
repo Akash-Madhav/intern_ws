@@ -1,1 +1,1 @@
-rclcpp;rclpy;std_msgs;ament_lint_auto;ament_lint_common
+rclcpp;rclpy;std_msgs;xacro;robot_state_publisher;ros_gz_sim;ros_gz_bridge;ros_gz_image;rviz2;rqt_image_view;teleop_twist_keyboard;ament_lint_auto;ament_lint_common

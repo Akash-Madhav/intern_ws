@@ -107,7 +107,7 @@
 			{
 				"command" : 9,
 				"file" : 3,
-				"line" : 47,
+				"line" : 49,
 				"parent" : 0
 			},
 			{
@@ -355,26 +355,13 @@
 			"destination" : "share/try",
 			"paths" : 
 			[
-				{
-					"from" : "models",
-					"to" : "."
-				},
-				{
-					"from" : "worlds",
-					"to" : "."
-				},
-				{
-					"from" : "launch",
-					"to" : "."
-				},
-				{
-					"from" : "config",
-					"to" : "."
-				},
-				{
-					"from" : "images",
-					"to" : "."
-				}
+				"models",
+				"worlds",
+				"launch",
+				"config",
+				"images",
+				"urdf",
+				"rviz"
 			],
 			"type" : "directory"
 		},

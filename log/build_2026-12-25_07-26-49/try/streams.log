@@ -1,0 +1,102 @@
+[0.008s] Invoking command in '/home/akash-madhav/intern_ws/build/try': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/akash-madhav/intern_ws/src/try -DCMAKE_INSTALL_PREFIX=/home/akash-madhav/intern_ws/install/try
+[0.081s] -- The C compiler identification is GNU 13.3.0
+[0.127s] -- The CXX compiler identification is GNU 13.3.0
+[0.142s] -- Detecting C compiler ABI info
+[0.224s] -- Detecting C compiler ABI info - done
+[0.230s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.231s] -- Detecting C compile features
+[0.231s] -- Detecting C compile features - done
+[0.239s] -- Detecting CXX compiler ABI info
+[0.324s] -- Detecting CXX compiler ABI info - done
+[0.331s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.331s] -- Detecting CXX compile features
+[0.332s] -- Detecting CXX compile features - done
+[0.335s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.444s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.538s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.579s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.592s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.609s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.627s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.692s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.695s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.775s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.790s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.810s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.876s] -- Found rclpy: 7.1.13 (/opt/ros/jazzy/share/rclpy/cmake)
+[0.879s] -- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.891s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.990s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.990s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.991s] -- Added test 'lint_cmake' to check CMake code style
+[0.992s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.994s] -- Added test 'xmllint' to check XML markup files
+[0.995s] -- Configuring done (1.0s)
+[0.999s] -- Generating done (0.0s)
+[1.001s] -- Build files have been written to: /home/akash-madhav/intern_ws/build/try
+[1.009s] Invoked command in '/home/akash-madhav/intern_ws/build/try' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/akash-madhav/intern_ws/src/try -DCMAKE_INSTALL_PREFIX=/home/akash-madhav/intern_ws/install/try
+[1.010s] Invoking command in '/home/akash-madhav/intern_ws/build/try': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/akash-madhav/intern_ws/build/try -- -j12 -l12
+[1.063s] Built target ament_cmake_python_copy_try
+[1.188s] running egg_info
+[1.189s] creating try.egg-info
+[1.199s] writing try.egg-info/PKG-INFO
+[1.199s] writing dependency_links to try.egg-info/dependency_links.txt
+[1.199s] writing top-level names to try.egg-info/top_level.txt
+[1.199s] writing manifest file 'try.egg-info/SOURCES.txt'
+[1.227s] reading manifest file 'try.egg-info/SOURCES.txt'
+[1.227s] writing manifest file 'try.egg-info/SOURCES.txt'
+[1.248s] Built target ament_cmake_python_build_try_egg
+[1.261s] Invoked command in '/home/akash-madhav/intern_ws/build/try' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/akash-madhav/intern_ws/build/try -- -j12 -l12
+[1.270s] Invoking command in '/home/akash-madhav/intern_ws/build/try': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/akash-madhav/intern_ws/build/try
+[1.277s] -- Install configuration: ""
+[1.277s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/environment/pythonpath.sh
+[1.277s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/environment/pythonpath.dsv
+[1.278s] -- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try-0.0.0-py3.12.egg-info
+[1.278s] -- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try-0.0.0-py3.12.egg-info/dependency_links.txt
+[1.278s] -- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try-0.0.0-py3.12.egg-info/PKG-INFO
+[1.278s] -- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try-0.0.0-py3.12.egg-info/SOURCES.txt
+[1.278s] -- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try-0.0.0-py3.12.egg-info/top_level.txt
+[1.278s] -- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try
+[1.278s] -- Installing: /home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try/__init__.py
+[1.303s] Listing '/home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try'...
+[1.303s] Compiling '/home/akash-madhav/intern_ws/install/try/lib/python3.12/site-packages/try/__init__.py'...
+[1.307s] -- Installing: /home/akash-madhav/intern_ws/install/try/lib/try/hello_world.py
+[1.307s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/models
+[1.307s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/models/test_box
+[1.307s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/models/test_box/model.config
+[1.307s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/models/test_box/model.sdf
+[1.308s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/worlds
+[1.308s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/worlds/my_world.sdf
+[1.308s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/worlds/empty_world.sdf
+[1.308s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/launch
+[1.308s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/launch/__pycache__
+[1.308s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/launch/__pycache__/empty.launch.cpython-312.pyc
+[1.308s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/launch/empty.launch.py
+[1.308s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/config
+[1.308s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/config/gz_bridge.yaml
+[1.308s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/images
+[1.308s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/urdf
+[1.308s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/urdf/camera.xacro
+[1.308s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/urdf/robot.xacro
+[1.309s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/urdf/gazebo_control.xacro
+[1.309s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/urdf/robot.urdf.xacro
+[1.309s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/urdf/lidar.xacro
+[1.309s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/urdf/inertial_macros.xacro
+[1.309s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/rviz
+[1.309s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/rviz/bot.rviz
+[1.309s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/ament_index/resource_index/package_run_dependencies/try
+[1.309s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/ament_index/resource_index/parent_prefix_path/try
+[1.309s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/environment/ament_prefix_path.sh
+[1.309s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/environment/ament_prefix_path.dsv
+[1.310s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/environment/path.sh
+[1.310s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/environment/path.dsv
+[1.310s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/local_setup.bash
+[1.310s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/local_setup.sh
+[1.310s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/local_setup.zsh
+[1.310s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/local_setup.dsv
+[1.310s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/package.dsv
+[1.310s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/ament_index/resource_index/packages/try
+[1.311s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/cmake/tryConfig.cmake
+[1.311s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/cmake/tryConfig-version.cmake
+[1.311s] -- Installing: /home/akash-madhav/intern_ws/install/try/share/try/package.xml
+[1.313s] Invoked command in '/home/akash-madhav/intern_ws/build/try' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/akash-madhav/intern_ws/build/try

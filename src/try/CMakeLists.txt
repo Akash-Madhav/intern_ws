@@ -36,11 +36,13 @@ install(
 
 install(
   DIRECTORY
-    models/
-    worlds/
-    launch/
-    config/
-    images/
+    models
+    worlds
+    launch
+    config
+    images
+    urdf
+    rviz
   DESTINATION share/${PROJECT_NAME}
 )
 

@@ -1,0 +1,21 @@
+[0.015s] Invoking command in '/home/akash-madhav/intern_ws/build/try': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/akash-madhav/intern_ws/build/try -- -j12 -l12
+[0.065s] [31mCMake Error at CMakeLists.txt:9 (find_package):
+[0.066s]   By not providing "Findament_cmake.cmake" in CMAKE_MODULE_PATH this project
+[0.066s]   has asked CMake to find a package configuration file provided by
+[0.066s]   "ament_cmake", but CMake did not find one.
+[0.066s] 
+[0.066s]   Could not find a package configuration file provided by "ament_cmake" with
+[0.066s]   any of the following names:
+[0.066s] 
+[0.066s]     ament_cmakeConfig.cmake
+[0.066s]     ament_cmake-config.cmake
+[0.066s] 
+[0.066s]   Add the installation prefix of "ament_cmake" to CMAKE_PREFIX_PATH or set
+[0.066s]   "ament_cmake_DIR" to a directory containing one of the above files.  If
+[0.066s]   "ament_cmake" provides a separate development package or SDK, be sure it
+[0.066s]   has been installed.
+[0.066s] 
+[0.066s] [0m
+[0.066s] -- Configuring incomplete, errors occurred!
+[0.068s] gmake: *** [Makefile:254: cmake_check_build_system] Error 1
+[0.070s] Invoked command in '/home/akash-madhav/intern_ws/build/try' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/akash-madhav/intern_ws/build/try -- -j12 -l12

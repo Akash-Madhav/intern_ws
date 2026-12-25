@@ -72,11 +72,13 @@ endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/try" TYPE DIRECTORY FILES
-    "/home/akash-madhav/intern_ws/src/try/models/"
-    "/home/akash-madhav/intern_ws/src/try/worlds/"
-    "/home/akash-madhav/intern_ws/src/try/launch/"
-    "/home/akash-madhav/intern_ws/src/try/config/"
-    "/home/akash-madhav/intern_ws/src/try/images/"
+    "/home/akash-madhav/intern_ws/src/try/models"
+    "/home/akash-madhav/intern_ws/src/try/worlds"
+    "/home/akash-madhav/intern_ws/src/try/launch"
+    "/home/akash-madhav/intern_ws/src/try/config"
+    "/home/akash-madhav/intern_ws/src/try/images"
+    "/home/akash-madhav/intern_ws/src/try/urdf"
+    "/home/akash-madhav/intern_ws/src/try/rviz"
     )
 endif()
 
