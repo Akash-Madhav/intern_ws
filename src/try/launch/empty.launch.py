@@ -14,7 +14,7 @@ def generate_launch_description():
     pkg_share = get_package_share_directory('try')
     ros_gz_sim_share = get_package_share_directory('ros_gz_sim')
 
-    default_world = os.path.join(pkg_share, 'worlds', 'empty_world.sdf')
+    default_world = os.path.join(pkg_share, 'worlds', 'my_world.sdf')
     xacro_file = os.path.join(pkg_share, 'urdf', 'robot.urdf.xacro')
     bridge_config = os.path.join(pkg_share, 'config', 'gz_bridge.yaml')
     rviz_config = os.path.join(pkg_share, 'rviz', 'bot.rviz')
